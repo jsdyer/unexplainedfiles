@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 300" fill="none">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#0c2631"/><stop offset=".49" stop-color="#245563"/><stop offset=".65" stop-color="#79a59f"/><stop offset=".74" stop-color="#b2c4a9"/><stop offset=".74" stop-color="#3b6e70"/><stop offset="1" stop-color="#0c2631"/>
+    </linearGradient>
+    <linearGradient id="mist"><stop stop-color="#0c2631"/><stop offset=".52" stop-color="#0c2631" stop-opacity="0"/></linearGradient>
+    <linearGradient id="beam"><stop stop-color="#fff1bc" stop-opacity="0"/><stop offset="1" stop-color="#ffdc95" stop-opacity=".53"/></linearGradient>
+    <radialGradient id="aura"><stop stop-color="#ffd790"/><stop offset=".13" stop-color="#ffce68" stop-opacity=".85"/><stop offset="1" stop-color="#ffce68" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="108" height="72" patternUnits="userSpaceOnUse">
+      <path d="M0 72V0H108" stroke="#99dfcf" stroke-width=".7" opacity=".3"/><path d="M50 36h8m-4-4v8" stroke="#99dfcf" opacity=".4"/>
+    </pattern>
+    <pattern id="stars" width="217" height="141" patternUnits="userSpaceOnUse" fill="#fff">
+      <circle cx="55" cy="20" r="1"/><circle cx="12" cy="80" r=".8"/><circle cx="176" cy="45" r=".9"/><circle cx="112" cy="28" r=".6"/><circle cx="97" cy="60" r="1.1"/><circle cx="198" cy="129" r=".65"/><circle cx="123" cy="124" r=".7"/><circle cx="81" cy="103" r=".65"/><circle cx="136" cy="101" r=".85"/>
+    </pattern>
+    <g id="light"><circle r="19" fill="url(#aura)"/><circle r="3" fill="#fffbd6"/></g>
+    <path id="pine" d="M0 0l-10 1 6-12h-4l6-12h-3l5-15 5 15H2l6 12H4L10 1Z"/>
+    <g id="water" stroke="#a3c9bb" opacity=".62">
+      <path d="M0 0h55m22 0h13m20 0h70M15 5h44m28 0h17m18 0h53M9 10h13m30 0h33m10 0h41m23 0h33"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h860v300H0z"/>
+  <path fill="url(#stars)" d="M0 0h860v176H0z"/>
+  <path fill="url(#grid)" d="M0 0h860v300H0z"/>
+  <g stroke="#a1f0d1" opacity=".35">
+    <circle cx="460" cy="117" r="113" stroke-dasharray="2 6"/>
+    <circle cx="460" cy="117" r="89"/><path d="M460 19v28m0 140v28M300 117h72m176 0h63"/>
+  </g>
+  <use href="#light" x="397" y="117"/><use href="#light" x="439" y="117"/><use href="#light" x="481" y="117"/><use href="#light" x="523" y="117"/>
+  <path fill="#2f5960" d="M0 136l123 55 99-16 62 19 34-6 99 20 56-4 18 6 46 2 78-14 65 17H0Z"/>
+  <path fill="#193c47" d="M0 175l130 30 63-12 55 12 38-6 26 8 42 2 40 13H0Z"/>
+  <use href="#water" x="260" y="223"/><use href="#water" x="463" y="225"/><use href="#water" x="392" y="243"/><use href="#water" x="211" y="250"/>
+  <path stroke="#ffdda1" opacity=".76" d="M446 225h28m-18 4h14m-30 4h27m-17 4h24m-13 6h17m-40 6h21m-6 8h15m-36 9h40"/>
+  <path fill="#0c2631" d="M860 160l-97 16-28 20-61 6-33 10-17 1-49 18-64 7 49 5 96 6-40 9 31 4-88 13-48 25h349z"/>
+  <g fill="#0c2631">
+    <use href="#pine" x="780" y="179"/><use href="#pine" x="764" y="187"/><use href="#pine" transform="translate(800 180) scale(1.6)"/><use href="#pine" transform="translate(825 180) scale(2.2)"/><use href="#pine" transform="translate(849 184) scale(1.7)"/>
+    <path d="M678 204l8-63h21l8 63zm2-66h33v5h-33zm4-14 13-9 13 9zM695 108h2v12h-2zm19 95v-22h39v22zm-4-22 14-12h18l15 12z"/>
+  </g>
+  <path fill="#d2d1ad" d="M679 202l8-58h9v58z"/><path fill="#b35d47" d="M684 159h24l2 13h-28z"/>
+  <path fill="url(#beam)" d="M689 133L283 157v45l406-65z"/>
+  <path fill="#ffd087" d="M686 126h21v12h-21zm36 59h6v8h-6zm15 0h6v8h-6z"/><circle cx="695" cy="132" r="32" fill="url(#aura)"/>
+  <path fill="url(#mist)" d="M0 0h860v300H0z"/>
+</svg>

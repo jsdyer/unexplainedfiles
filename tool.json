@@ -1,16 +1,23 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
+  "id": "unexplainedfiles",
+  "title": "Unexplained Files",
+  "description": "Explore Canadian UFO reports. Compare what people saw with the investigation records, follow each timeline and open the original sources.",
+  "category": "explorers",
+  "tags": [
+    "Canada",
+    "UFO",
+    "UAP",
+    "archives",
+    "Shag Harbour",
+    "investigations"
+  ],
   "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "url": "/unexplainedfiles/",
+  "source": "https://github.com/jsdyer/unexplainedfiles",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "reference",
+    "detail": "Read Canadian archival files and compare them with later accounts and the 2025 Sky Canada report."
   }
 }
