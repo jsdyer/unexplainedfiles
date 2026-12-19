@@ -154,3 +154,20 @@ footer {padding:1rem 0 2rem; border-top:1px solid var(--line); font-size:.9rem}
   li,.row {break-inside:avoid}
   #records h3 {break-after:avoid}
 }
+
+#blue-book {margin-block:1.75rem; padding-block:1.6rem; border-top:1px solid var(--line); scroll-margin-top:1rem}
+#blue-book .eyebrow {color:var(--sun)}
+#blue-book h2 {font-size:clamp(1.8rem,4vw,2.6rem); margin:.4rem 0 .8rem}
+#blue-book p {max-width:78ch}
+#book-filters {display:grid; gap:.85rem; grid-template-columns:2fr 1fr auto; align-items:end; color:var(--sea); margin:1rem 0}
+#book-list {list-style:none; padding:0; display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line); border:1px solid var(--line); max-height:23rem; overflow:auto}
+#book-list a {background:#173b46; color:#f3f9f6; display:flex; flex-direction:column; gap:.55rem; justify-content:space-between; height:100%; padding:1rem; overflow-wrap:anywhere; text-decoration:none}
+#book-list small {font: .85rem var(--mono); color:var(--sea)}
+#book-list a:hover,#book-list a:focus-visible {background:#24505a; text-decoration:underline; outline-offset:-3px}
+#book-list ~ p {font-size:.9rem; color:#d3e6e5; margin-top:.6rem}
+@media (max-width:650px){
+  #book-filters {grid-template-columns:1fr auto}
+  #book-filters label:first-child {grid-column:1/-1}
+  #book-list {grid-template-columns:1fr}
+}
+@media print{#blue-book{display:none}}

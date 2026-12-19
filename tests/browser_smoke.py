@@ -89,7 +89,22 @@ def main():
                 page.goto(url + "#shag-harbour/falcon-lake")
                 page.wait_for_selector("#comparison")
                 assert "Falcon Lake" in page.locator("#comparison").inner_text()
+                page.click('a[href="#blue-book"]')
+                page.wait_for_selector("#book-list a")
+                assert page.locator("#book-list a").count() == 74
+                assert page.locator("#comparison").is_visible()
+                page.fill("#book-search", "Halifax")
+                assert page.locator("#book-list a").count() == 1
+                assert page.locator("#book-list a").get_attribute("href") == "https://catalog.archives.gov/id/302537995"
+                page.select_option("#book-era", "1947")
+                assert page.locator("#book-list").is_hidden()
+                page.click("#book-filters button")
+                assert page.locator("#book-list a").count() == 74
+                page.fill("#book-search", "302537995")
+                assert "Halifax" in page.locator("#book-list").inner_text()
+                assert page.url.endswith("#blue-book")
                 page.emulate_media(media="print")
+                assert page.locator("#blue-book").is_hidden()
                 assert page.locator(".sources").is_visible()
                 assert page.locator("#search").is_hidden()
                 assert not errors, errors

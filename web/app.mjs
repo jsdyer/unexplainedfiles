@@ -147,7 +147,7 @@ $('kind').onchange = $('era').onchange = () => render({filtering:true});
 $('clear').onclick = () => { clear(); choose([cases[0]]); $('search').focus(); };
 $('compare').onchange = () => choose(selection(cases, selected[0].id + '/' + $('compare').value));
 window.addEventListener('hashchange', () => {
-  if (location.hash === '#main') return;
+  if (['#main', '#blue-book'].includes(location.hash)) return;
   clear();
   selected = selection(cases, location.hash);
   render();

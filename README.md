@@ -3,7 +3,7 @@
 [Open the Canadian casebook](https://coolcode.ca/unexplainedfiles/) · [Compare Shag Harbour and Falcon Lake](https://coolcode.ca/unexplainedfiles/#shag-harbour/falcon-lake)
 
 <!-- coolcode:guide -->
-Open Shag Harbour and follow the numbered links from the rescue report to the final diving message. Compare a second case, then save both timelines and their citations in a text file.
+Open Shag Harbour and follow the numbered links from the rescue report to the final diving message. Compare a second case, then save both timelines and their citations in a text file. Search Project Blue Book for Halifax and open the March 1965 file.
 <!-- /coolcode:guide -->
 
 ## Try a case
@@ -25,7 +25,7 @@ Dates in the timeline may describe a report, subsequent investigation or later p
 
 ## Privacy
 
-The browser filters the bundled case index locally. The app does not store searches or send them to the catalogue. Only known case slugs enter the address fragment. CoolCode’s standard navigation and aggregate visit counter load on the public site. A source link takes you to another host without a referrer. Copy and download actions run on request.
+The browser filters the bundled case index locally. The app does not store searches or send them to the catalogue. Only known case slugs and section names enter the address fragment. CoolCode’s standard navigation and aggregate visit counter load on the public site. A source link takes you to another host without a referrer. Copy and download actions run on request.
 
 ## Expand or customize
 
@@ -44,7 +44,13 @@ python3 tests/browser_smoke.py
 python3 -m http.server 8000 --directory dist
 ```
 
-Review the local site at [localhost](http://localhost:8000/). Commit the reviewed source changes, leaving the generated dist folder out. Push to main to trigger checks and GitHub Pages publication. Verify the live single case, comparison, citations and download. Follow the [CoolCode lifecycle](https://github.com/jsdyer/jsdyer.github.io/blob/main/docs/tool-lifecycle.md) for catalogue registration, guide synchronization, sitemap, audit and monitoring checks. This is a curated reference with no collector.
+Review the local site at [localhost](http://localhost:8000/). Commit the reviewed source changes, leaving the generated dist folder out. Push to main to trigger checks and GitHub Pages publication. Verify the live single case, comparison, citations and download. Follow the [CoolCode lifecycle](https://github.com/jsdyer/jsdyer.github.io/blob/main/docs/tool-lifecycle.md) for catalogue registration, guide synchronization, sitemap, audit and monitoring checks. The casebook is curated. The separate Blue Book title index has a daily collector.
+
+## Canada in Project Blue Book
+
+[Browse files](https://coolcode.ca/unexplainedfiles/#blue-book). The 5 October 2026 [U.S. National Archives export of series 597821](https://catalog.archives.gov/medialz/bulk-downloads/uaps/JSON/catalog-export-597821.json) contains 10,622 file units. The index selects 74 unrestricted titles with the standalone word “Canada”. Some titles name only a town or province and fall outside this selection. Year filters read the title only. A file unit can describe several reports or overlap other files.
+
+To check the reviewed identifiers against the [official bulk edition](https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download), run <code>python3 scripts/check_blue_book.py /path/to/catalog-export-597821.json</code>. The script checks a file hash before restoring one missing comma between complete records in memory. Review any changed export manually. The daily job rechecks all identifiers in blue-book.json against series 597821 using the [National Archives Catalog API](https://www.archives.gov/research/catalog/help/api), requires unrestricted access and use, and republishes only NAIDs and catalogue titles. This product uses the National Archives Catalog API but is not endorsed or certified by the National Archives and Records Administration.
 
 ## Daily API checks
 

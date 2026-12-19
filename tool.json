@@ -9,7 +9,8 @@
     "UAP",
     "archives",
     "Shag Harbour",
-    "investigations"
+    "investigations",
+    "Project Blue Book"
   ],
   "icon": "scan-search",
   "url": "/unexplainedfiles/",
@@ -17,7 +18,23 @@
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "reference",
-    "detail": "Read Canadian archival files and compare them with later accounts and the 2025 Sky Canada report."
+    "mode": "mixed",
+    "detail": "Compare Canadian archival files with later reports. Search U.S. Project Blue Book catalogue titles checked daily.",
+    "probes": [
+      {
+        "label": "Project Blue Book titles checked",
+        "url": "https://coolcode.ca/unexplainedfiles/api-sample.json",
+        "path": [
+          "checkedAt"
+        ],
+        "count_at": {
+          "path": [
+            "count"
+          ],
+          "unit": "files"
+        }
+      }
+    ],
+    "cadence": "Daily catalogue title check, curated case timelines reviewed manually"
   }
 }

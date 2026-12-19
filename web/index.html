@@ -8,6 +8,7 @@
   <link rel="icon" href="./mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./style.css">
   <script type="module" src="./app.mjs"></script>
+  <script type="module" src="./blue-book.mjs"></script>
   {{VISIT_COUNTER}}
 </head>
 <body data-tool-id="{{TOOL_ID}}">
@@ -17,7 +18,7 @@
     <div>
       <p class="eyebrow">Canada &nbsp; / &nbsp; UFO casebook</p>
       <h1>{{TITLE}}</h1>
-      <p class="intro">{{DESCRIPTION}}</p>
+      <p class="intro">{{DESCRIPTION}} <a href="#blue-book">Search Project Blue Book ↓</a></p>
       {{COMMITMENTS}}
     </div>
     <small class="caption">Illustration inspired by the Shag Harbour report</small>
@@ -57,6 +58,23 @@
         <a class="return" href="#main">↑ Back to the case index</a>
       </article>
     </div>
+    <section id="blue-book" aria-labelledby="book-heading" tabindex="-1">
+      <p class="eyebrow">U.S. National Archives &nbsp; / &nbsp; Series 597821</p>
+      <h2 id="book-heading">Canada in Project Blue Book</h2>
+      <p>What did the U.S. Air Force file under Halifax? Search titles from <a href="https://catalog.archives.gov/id/597821" rel="noreferrer">its UFO investigation files</a>, then open a title to inspect the catalogue record.</p>
+      <form id="book-filters" hidden>
+        <label for="book-search">Search by place, year or catalogue ID
+          <input type="search" id="book-search" placeholder="Try Halifax, Toronto or 1965" autocomplete="off">
+        </label>
+        <label for="book-era">Year in title<select id="book-era"><option value="">All years</option></select></label>
+        <button type="reset">Reset files</button>
+      </form>
+      <p id="book-count" role="status">Browse the <a href="https://www.archives.gov/research/catalog/catalog-bulk-downloads/uap-bulk-download" rel="noreferrer">official collection</a> directly.</p>
+      <ul id="book-list" aria-label="Matching file titles"></ul>
+      <p>The selection covers titles containing the word “Canada” in the October 2026 export. Other Canadian files may use only a place name. Dates and spellings follow the titles. A file can cover multiple reports and does not establish what caused a sighting.</p>
+      <p id="book-checked"></p>
+      <p>This product uses the National Archives Catalog API but is not endorsed or certified by the National Archives and Records Administration.</p>
+    </section>
     <!-- common-use-links -->
     <div class="notes">
       <section><h2>Reading the files</h2>
