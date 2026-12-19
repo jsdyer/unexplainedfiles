@@ -45,3 +45,9 @@ python3 -m http.server 8000 --directory dist
 ```
 
 Review the local site at [localhost](http://localhost:8000/). Commit the reviewed source changes, leaving the generated dist folder out. Push to main to trigger checks and GitHub Pages publication. Verify the live single case, comparison, citations and download. Follow the [CoolCode lifecycle](https://github.com/jsdyer/jsdyer.github.io/blob/main/docs/tool-lifecycle.md) for catalogue registration, guide synchronization, sitemap, audit and monitoring checks. This is a curated reference with no collector.
+
+## Daily API checks
+
+Add the server-side `NARA_API_KEY` repository secret in Settings → Secrets and variables → Actions. Run **Refresh API sample** on main. The same collector runs daily. Only the collection step receives this key. Run `python3 scripts/api.py` in a private environment to reproduce a check. The offline site build requires no credentials.
+
+An unsuccessful check preserves the last successful sample. The workflow records a public status in `api-health.json`, requests a Pages rebuild and fails its final step. Review the last successful check independently of the latest attempt. After correcting access, rerun the workflow. Secret values and upstream error bodies stay out of the status and samples.
